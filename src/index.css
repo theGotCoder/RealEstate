@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+
+@import "tailwindcss";
+
+* {
+  font-family: "Outfit";
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.black_bg {
+  background-color: rgba(0, 0, 0, 0.9);
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  z-index: 20;
+  transition: all 0.3s ease-in-out;
+}
